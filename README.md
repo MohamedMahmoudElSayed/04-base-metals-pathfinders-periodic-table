@@ -6,6 +6,15 @@ An interactive geological reference for base metals, sulfides, and pathfinder el
 
 Open [`index.html`](index.html) in a modern browser. The project is a self-contained HTML page with no build step or external JavaScript dependencies.
 
+## 🚀 Launch Application
+
+[▶️ RUN ]
+
+https://mohamedmahmoudelsayed.github.io/04-base-metals-pathfinders-periodic-table/
+
+Open the interactive application directly in your browser.
+
+
 ## GitHub Pages
 
 To host the page, open **Settings > Pages**, choose **Deploy from a branch**, select the default branch and `/ (root)`, then save.
